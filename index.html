@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Teacher's Day - Abhinesh Sir</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body { background-image: url(assets/bg1.png);
+      background-position: fixed;
+      background-size: cover;
+      background-repeat: no-repeat;
+      
+      text-align: center;
+      color: #fff;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      padding: 30px;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #fff;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #fefefe;
+      margin-top: 10px;
+    }
+
+    .sir-photo {
+      margin: 30px auto;
+    }
+
+    .sir-photo img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      object-fit: cover;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    .wish {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #fff;
+      margin: 20px 0;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #00c6ff; }
+      to { text-shadow: 0 0 20px #fff, 0 0 30px #0072ff; }
+    }
+
+    .thoughts {
+      margin: 40px auto;
+      padding: 20px;
+      max-width: 800px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .thoughts h2 {
+      color: #FFD700;
+      margin-bottom: 15px;
+    }
+
+    .thoughts p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #2575fc;
+    }
+
+    /* Manual CSS Slider */
+    .slideshow {
+      position: relative;
+      max-width: 800px;
+      margin: 50px auto;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+    }
+
+    .slides input {
+      display: none;
+    }
+
+    .slide {
+      display: none;
+      width: 100%;
+    }
+
+    .slide img {
+      width: 100%;
+      max-height: 60vh;
+      object-fit: cover;
+      border-radius: 15px;
+    }
+
+    /* Show selected image */
+    #s1:checked ~ .s1,
+    #s2:checked ~ .s2,
+    #s3:checked ~ .s3 {
+      display: block;
+    }
+
+    /* Navigation buttons */
+    .navigation {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .bar {
+      display: inline-block;
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: #fff;
+      margin: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .bar:hover {
+      background: #0072ff;
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 15px;
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Happy Teacher’s Day</h1>
+    <p>To Our Respected Mentor - <strong>Abhinesh Sir</strong></p>
+  </header>
+
+  <div class="sir-photo">
+    <img src="assets/img1.jpg" alt="Abhinesh Sir">
+  </div>
+
+  <div class="wish">We are forever grateful for your guidance</div>
+
+  <div class="thoughts">
+    <h2>Your Inspiration</h2>
+    <p>
+        “Great teachers don’t just teach lessons, they shape lives.”<br>
+      “A good teacher can inspire hope, ignite the imagination, and instill a love of learning.”  
+      <br><br>
+      Dear Sir, thank you for your endless support, patience, and wisdom.  
+      You are more than a teacher – you are our guide, mentor, and role model.  
+    </p>
+  </div>
+
+  <!-- Manual Slideshow -->
+  <div class="slideshow">
+    <!-- Radio buttons -->
+    <input type="radio" name="r" id="s1" checked>
+    <input type="radio" name="r" id="s2">
+    <input type="radio" name="r" id="s3">
+
+    <!-- Slides -->
+    <div class="slide s1"><img src="assets/classroom1.jpg" alt="Classroom Memories"></div>
+    <div class="slide s2"><img src="assets/classroom4.jpg" alt="Happy Moments" style="width: 100%; height: 400px;"></div>
+    <div class="slide s3"><img src="assets/classroom3.jpg" alt="Learning Together"></div>
+
+    <!-- Navigation dots -->
+    <div class="navigation">
+      <label for="s1" class="bar"></label>
+      <label for="s2" class="bar"></label>
+      <label for="s3" class="bar"></label>
+    </div>
+  </div>
+
+  <footer>
+    <p>Made with respect & gratitude by Your Student, Sahar Jamal</p>
+  </footer>
+
+</body>
+</html>
